@@ -136,3 +136,87 @@ To remove privileges, select the privilige to be removed and click 'Remove' butt
   [7]: /media/1050/previllage-10.jpg
   [8]: /media/1051/previllage-7.jpg
   [9]: /media/1052/privilege-9.jpg
+
+
+
+
+
+
+
+
+
+
+{!toc}
+
+
+# Root directory of App project
+
+From the main menu bar, select “File > Import....” The Import wizard opens.
+
+![][1]
+
+Select “Tizen > Tizen Project” and click Next.
+
+![][2]
+
+Click the radio button next to “Select root directory” and click the “Browse…” button on the following dialog.
+
+![][3]
+
+Select to root folder of app projects.
+
+![][4]
+
+If you have selected a root folder containing an entire Tizen Apps project, the project name will appear in the box below, already checked.
+
+Select "Platform" and click "Finish" to perform the import.
+
+If you want to copy app code to workspace, please select "Copy projects into workspace" option. It is not mandatory option.
+
+![][5]
+
+**[ Result ]**
+
+![][6]
+
+# Archive File (.wgt)
+
+To import an Tizen Web App project from an archive file(.wgt), follow these steps.
+
+From the main menu bar, select “File > Import....” The Import wizard opens.
+
+![][7]
+
+Select “Tizen > Tizen Project” and click Next.
+
+![][8]
+
+Click the radio button next to “Select archive file” and click the Browse button on the following dialog.
+
+![][9]
+
+Find the archive file(.wgt) on your hard disk. Click Open to select it.
+![][10]
+
+If you have selected an archive file(.wgt) containing an entire Tizen App project, the project name will appear in the box below, already checked.
+
+Click Finish to perform the import.
+
+![][11]
+
+**[ Result ]**
+![][12]
+
+
+  [1]: /media/1054/01.png
+  [2]: /media/1055/02.png
+  [3]: /media/1056/03.png
+  [4]: /media/1057/04.png
+  [5]: /media/1058/05.png
+  [6]: /media/1059/06.png
+  [7]: /media/1060/01-1.png
+  [8]: /media/1061/02-1.png
+  [9]: /media/1062/07.png
+  [10]: /media/1063/08-1.png
+  [11]: /media/1064/09.png
+  [12]: /media/1065/10-7.png
